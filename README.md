@@ -14,7 +14,9 @@
     Designed and engineered to showcase creative projects, professional experiences, and technical skills with modern aesthetics.
   </p>
 
-  <a href="https://github.com/Alok345/First-portfolio"><strong>Explore the Live Demo »</strong></a>
+  <a href="https://alok-sde.vercel.app"><strong>Explore the Live Demo »</strong></a>
+  <br />
+  <sub>Live at: <a href="https://alok-sde.vercel.app">https://alok-sde.vercel.app</a></sub>
 </div>
 
 ---
