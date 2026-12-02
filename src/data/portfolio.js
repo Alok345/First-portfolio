@@ -1,0 +1,121 @@
+export const personalInfo = {
+  name: "Alok Kumar",
+  handle: "Alok345",
+  role: "Full Stack Engineer & UI Architect",
+  tagline: "Crafting fast, scalable web applications and thoughtful digital experiences.",
+  bio: "I'm a software developer passionate about building clean, high-performance interfaces and resilient backend systems. I love turning complex problems into intuitive products using modern JavaScript, React, Node.js, and cloud-native tools.",
+  location: "India",
+  email: "alokkumar.dev@example.com",
+  availability: "Open to opportunities & collaborations",
+  github: "https://github.com/Alok345",
+  linkedin: "https://linkedin.com/in/alok345",
+  twitter: "https://x.com/alok345",
+  resumeUrl: "#contact",
+  stats: [
+    { label: "Projects Built", value: "15+" },
+    { label: "Technologies", value: "20+" },
+    { label: "Commits / Year", value: "500+" },
+  ],
+};
+
+export const skillCategories = [
+  {
+    title: "Frontend",
+    description: "Responsive, accessible, and animated user interfaces.",
+    skills: ["React", "Next.js", "JavaScript (ES6+)", "TypeScript", "Tailwind CSS", "Framer Motion", "HTML5 / CSS3"],
+  },
+  {
+    title: "Backend & APIs",
+    description: "Scalable server architectures and data pipelines.",
+    skills: ["Node.js", "Express", "REST APIs", "GraphQL", "PostgreSQL", "MongoDB", "Redis"],
+  },
+  {
+    title: "Tools & Cloud",
+    description: "Modern DevOps, version control, and deployment workflows.",
+    skills: ["Git & GitHub", "Vite", "Docker", "Vercel", "AWS", "Linux", "Figma"],
+  },
+];
+
+export const experiences = [
+  {
+    period: "2024 — Present",
+    title: "Full Stack Developer",
+    organization: "Independent & Open Source",
+    summary: "Designing and shipping production React + Node.js applications, developer tools, and responsive design systems.",
+  },
+  {
+    period: "2022 — 2024",
+    title: "Frontend & UI Engineering",
+    organization: "Freelance & Web Projects",
+    summary: "Built interactive dashboards, landing pages, and component libraries with strong focus on Core Web Vitals.",
+  },
+];
+
+export const projects = [
+  {
+    id: 1,
+    title: "CloudPulse Analytics",
+    category: "Full Stack",
+    featured: true,
+    description: "Real-time application telemetry and API monitoring dashboard with live WebSocket streams, custom alert rules, and interactive time-series charts.",
+    tech: ["React", "Node.js", "WebSockets", "Tailwind CSS", "PostgreSQL"],
+    github: "https://github.com/Alok345",
+    live: "https://github.com/Alok345/First-portfolio",
+    accent: "from-cyan-500/20 to-indigo-500/20",
+  },
+  {
+    id: 2,
+    title: "DevFlow Workspace",
+    category: "Frontend",
+    featured: true,
+    description: "Minimalist Kanban & sprint planner for engineering teams featuring keyboard shortcuts, optimistic UI updates, and dark-first glassmorphic design.",
+    tech: ["React", "Vite", "Framer Motion", "Tailwind CSS"],
+    github: "https://github.com/Alok345",
+    live: "https://github.com/Alok345/First-portfolio",
+    accent: "from-indigo-500/20 to-violet-500/20",
+  },
+  {
+    id: 3,
+    title: "PromptVault CLI & Web",
+    category: "Tools",
+    featured: false,
+    description: "Versioned prompt and snippet manager for developers with instant fuzzy search, tag filtering, and Markdown export.",
+    tech: ["JavaScript", "Express", "MongoDB", "React"],
+    github: "https://github.com/Alok345",
+    live: "https://github.com/Alok345",
+    accent: "from-emerald-500/20 to-cyan-500/20",
+  },
+  {
+    id: 4,
+    title: "FinTrack Personal Ledger",
+    category: "Full Stack",
+    featured: false,
+    description: "Smart expense and budget tracker with automated category insights, monthly cash-flow breakdowns, and CSV export.",
+    tech: ["React", "Node.js", "Chart.js", "Tailwind CSS"],
+    github: "https://github.com/Alok345",
+    live: "https://github.com/Alok345",
+    accent: "from-amber-500/20 to-rose-500/20",
+  },
+  {
+    id: 5,
+    title: "GlassUI Component Kit",
+    category: "Frontend",
+    featured: false,
+    description: "Accessible, copy-paste Tailwind CSS + Framer Motion UI primitives built for modern dark-mode web applications.",
+    tech: ["React", "Tailwind CSS", "Framer Motion"],
+    github: "https://github.com/Alok345",
+    live: "https://github.com/Alok345",
+    accent: "from-sky-500/20 to-blue-500/20",
+  },
+  {
+    id: 6,
+    title: "RepoLens Insights",
+    category: "Tools",
+    featured: false,
+    description: "GitHub repository analyzer that visualizes commit velocity, language distribution, and contributor activity.",
+    tech: ["React", "GitHub API", "Vite", "Tailwind CSS"],
+    github: "https://github.com/Alok345",
+    live: "https://github.com/Alok345",
+    accent: "from-violet-500/20 to-fuchsia-500/20",
+  },
+];
