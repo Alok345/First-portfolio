@@ -6,7 +6,7 @@ This is my portfolio for backend and full-stack engineering work. It brings toge
 
 ## Project overview
 
-I built the site with React, Vite, Tailwind CSS, and Framer Motion. It includes responsive navigation, filterable project cards, and links to source code and the live portfolio. Project descriptions, professional experience, and contact links are maintained in one data module.
+I built the site with React, Vite, Tailwind CSS, and Framer Motion. It includes responsive navigation, filterable case studies, and verified links to my GitHub and LinkedIn profiles. Project descriptions, professional experience, and contact links are maintained in one data module.
 
 ## Run locally
 

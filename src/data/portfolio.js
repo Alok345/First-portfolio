@@ -55,31 +55,41 @@ export const experiences = [
 
 export const projects = [
   {
-    id: 1,
-    title: 'Subscription Billing System',
-    category: 'Backend',
-    description: 'A metered subscription API that records usage, checks monthly plan quotas, and calculates overage charges. Swagger documents the endpoints and MySQL stores plans, subscriptions, and usage events.',
-    tech: ['NestJS', 'TypeScript', 'MySQL', 'TypeORM', 'Swagger'],
-    github: 'https://github.com/Alok345/subscription-billing-system',
-    accent: 'from-cyan-500/20 to-indigo-500/20',
+    "id": 1,
+    "title": "HRMS and Attendance",
+    "category": "Mobile",
+    "description": "A Flutter and Firebase employee app with attendance, leave requests, expenses, and payroll. The admin screens support reviewing requests, managing records, and exporting attendance data.",
+    "tech": [
+      "Flutter",
+      "Dart",
+      "Firebase Auth",
+      "Firestore"
+    ],
+    "accent": "from-cyan-500/20 to-indigo-500/20"
   },
   {
-    id: 2,
-    title: 'User Management in CodeIgniter',
-    category: 'Backend',
-    description: 'A PHP admin sample for listing, creating, editing, and deleting user records. It shows how CodeIgniter controllers and views connect to a MySQL model and return form validation feedback.',
-    tech: ['PHP', 'CodeIgniter', 'MySQL'],
-    github: 'https://github.com/Alok345/user_management_codeIgnitor',
-    accent: 'from-violet-500/20 to-fuchsia-500/20',
+    "id": 2,
+    "title": "WhatsApp Automation Dashboard",
+    "category": "Automation",
+    "description": "A dashboard contribution to a WhatsApp integration gateway. I updated its branding and clarified operator sign-in. The interface also gives operators a place to see session status and manage webhooks.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "NestJS"
+    ],
+    "accent": "from-emerald-500/20 to-cyan-500/20"
   },
   {
-    id: 3,
-    title: 'Software Engineering Portfolio',
-    category: 'Frontend',
-    description: 'A responsive React site that organizes project write-ups, source links, and a career timeline. Project cards are filterable and share a single content model.',
-    tech: ['React', 'Vite', 'Tailwind CSS', 'Framer Motion'],
-    github: 'https://github.com/Alok345/First-portfolio',
-    live: 'https://alok-sde.vercel.app/',
-    accent: 'from-emerald-500/20 to-cyan-500/20',
-  },
+    "id": 3,
+    "title": "Studio Dashboard Starter",
+    "category": "Dashboard",
+    "description": "A Next.js starter with Firebase email sign-in and protected dashboard navigation. It establishes the app layout and scaffolds separate project and enquiry areas for future workflows.",
+    "tech": [
+      "Next.js",
+      "TypeScript",
+      "Firebase Auth",
+      "Tailwind CSS"
+    ],
+    "accent": "from-violet-500/20 to-fuchsia-500/20"
+  }
 ];

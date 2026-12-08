@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Github, FolderGit2 } from 'lucide-react';
+import { FolderGit2 } from 'lucide-react';
 import { projects } from '../data/portfolio';
 
-const categories = ['All', 'Backend', 'Frontend'];
+const categories = ['All', ...new Set(projects.map((project) => project.category))];
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -27,10 +27,10 @@ export default function Projects() {
             02. Selected Work
           </span>
           <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">
-            Featured <span className="text-gradient">Projects</span>
+            Selected <span className="text-gradient">Case Studies</span>
           </h2>
           <p className="mt-4 text-slate-400">
-            Browse the source code and project write-ups for these backend and frontend work samples.
+            Examples of my work on employee tools, automation dashboards, and authenticated web apps.
           </p>
         </motion.div>
 
@@ -74,33 +74,11 @@ export default function Projects() {
                 />
 
                 <div className="relative z-10">
-                  <div className="flex items-center justify-between mb-5">
-                    <span className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-cyan-400">
-                      <FolderGit2 className="w-5 h-5" />
+                  <div className="mb-5 flex items-center justify-between gap-3">
+                    <span className="rounded-xl border border-cyan-400/20 bg-cyan-500/10 p-2.5 text-cyan-400">
+                      <FolderGit2 className="h-5 w-5" />
                     </span>
-
-                    <div className="flex items-center gap-2">
-                      <a
-                        href={project.github}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={`${project.title} GitHub`}
-                        className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
-                      >
-                        <Github className="w-4 h-4" />
-                      </a>
-                      {project.live && (
-                        <a
-                          href={project.live}
-                          target="_blank"
-                          rel="noreferrer"
-                          aria-label={`${project.title} Live Demo`}
-                          className="p-2 rounded-lg text-slate-400 hover:text-cyan-400 hover:bg-white/10 transition-colors"
-                        >
-                          <ExternalLink className="w-4 h-4" />
-                        </a>
-                      )}
-                    </div>
+                    <span className="text-xs font-medium text-slate-400">{project.category}</span>
                   </div>
 
                   <h3 className="font-display font-semibold text-xl text-white group-hover:text-cyan-300 transition-colors">
