@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ExternalLink, Github, FolderGit2, Star } from 'lucide-react';
+import { ExternalLink, Github, FolderGit2 } from 'lucide-react';
 import { projects } from '../data/portfolio';
 
-const categories = ['All', 'Full Stack', 'Frontend', 'Tools'];
+const categories = ['All', 'Backend', 'Frontend'];
 
 export default function Projects() {
   const [activeCategory, setActiveCategory] = useState('All');
@@ -30,7 +30,7 @@ export default function Projects() {
             Featured <span className="text-gradient">Projects</span>
           </h2>
           <p className="mt-4 text-slate-400">
-            A curated collection of applications, developer tools, and UI systems I&apos;ve built.
+            Browse the source code and project write-ups for these backend and frontend work samples.
           </p>
         </motion.div>
 
@@ -80,12 +80,6 @@ export default function Projects() {
                     </span>
 
                     <div className="flex items-center gap-2">
-                      {project.featured && (
-                        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[11px] font-medium bg-amber-400/10 text-amber-300 border border-amber-400/20">
-                          <Star className="w-3 h-3 fill-amber-300" />
-                          Featured
-                        </span>
-                      )}
                       <a
                         href={project.github}
                         target="_blank"
@@ -95,15 +89,17 @@ export default function Projects() {
                       >
                         <Github className="w-4 h-4" />
                       </a>
-                      <a
-                        href={project.live}
-                        target="_blank"
-                        rel="noreferrer"
-                        aria-label={`${project.title} Live Demo`}
-                        className="p-2 rounded-lg text-slate-400 hover:text-cyan-400 hover:bg-white/10 transition-colors"
-                      >
-                        <ExternalLink className="w-4 h-4" />
-                      </a>
+                      {project.live && (
+                        <a
+                          href={project.live}
+                          target="_blank"
+                          rel="noreferrer"
+                          aria-label={`${project.title} Live Demo`}
+                          className="p-2 rounded-lg text-slate-400 hover:text-cyan-400 hover:bg-white/10 transition-colors"
+                        >
+                          <ExternalLink className="w-4 h-4" />
+                        </a>
+                      )}
                     </div>
                   </div>
 

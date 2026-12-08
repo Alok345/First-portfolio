@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowRight, Github, Linkedin, Mail, Sparkles, ChevronDown } from 'lucide-react';
+import { ArrowRight, Github, Linkedin, Sparkles, ChevronDown } from 'lucide-react';
 import { personalInfo } from '../data/portfolio';
 
 export default function Hero() {
@@ -99,13 +99,6 @@ export default function Hero() {
               >
                 <Linkedin className="w-5 h-5" />
               </a>
-              <a
-                href={`mailto:${personalInfo.email}`}
-                aria-label="Email"
-                className="p-2.5 rounded-xl glass-card text-slate-400 hover:text-cyan-400 hover:border-cyan-400/40 transition-colors"
-              >
-                <Mail className="w-5 h-5" />
-              </a>
             </motion.div>
           </div>
 
@@ -132,15 +125,14 @@ export default function Hero() {
                   <span className="text-cyan-300">developer</span> = {'{\n'}
                   {'  '}name: <span className="text-emerald-400">&quot;{personalInfo.name}&quot;</span>,{'\n'}
                   {'  '}handle: <span className="text-emerald-400">&quot;@{personalInfo.handle}&quot;</span>,{'\n'}
-                  {'  '}focus: [<span className="text-emerald-400">&quot;React&quot;</span>, <span className="text-emerald-400">&quot;Node.js&quot;</span>, <span className="text-emerald-400">&quot;UI&quot;</span>],{'\n'}
-                  {'  '}cleanCode: <span className="text-amber-300">true</span>,{'\n'}
-                  {'  '}coffeeLevel: <span className="text-amber-300">100</span>{'\n'}
+                  {'  '}focus: [<span className="text-emerald-400">&quot;PHP&quot;</span>, <span className="text-emerald-400">&quot;MySQL&quot;</span>, <span className="text-emerald-400">&quot;REST APIs&quot;</span>],{'\n'}
+                  {'  '}location: <span className="text-emerald-400">&quot;{personalInfo.location}&quot;</span>{'\n'}
                   {'};'}
                 </code>
               </pre>
 
               {/* Stats Row */}
-              <div className="mt-6 pt-5 border-t border-white/10 grid grid-cols-3 gap-3 text-center">
+              <div className="mt-6 pt-5 border-t border-white/10 grid grid-cols-2 gap-3 text-center">
                 {personalInfo.stats.map((stat) => (
                   <div key={stat.label} className="rounded-xl bg-white/[0.03] p-2.5 border border-white/5">
                     <div className="font-display font-bold text-lg sm:text-xl text-white">

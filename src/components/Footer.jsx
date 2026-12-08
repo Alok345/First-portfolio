@@ -1,4 +1,4 @@
-import { ArrowUp, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowUp, Github, Linkedin } from 'lucide-react';
 import { personalInfo } from '../data/portfolio';
 
 export default function Footer() {
@@ -29,13 +29,6 @@ export default function Footer() {
             className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
           >
             <Linkedin className="w-4 h-4" />
-          </a>
-          <a
-            href={`mailto:${personalInfo.email}`}
-            aria-label="Email"
-            className="p-2 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
-          >
-            <Mail className="w-4 h-4" />
           </a>
           <a
             href="#home"

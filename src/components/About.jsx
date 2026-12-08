@@ -23,7 +23,7 @@ export default function About() {
             01. About Me
           </span>
           <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold text-white">
-            Engineering with <span className="text-gradient">Precision &amp; Craft</span>
+            Backend &amp; <span className="text-gradient">Full-Stack Engineering</span>
           </h2>
           <p className="mt-4 text-slate-400 leading-relaxed">
             {personalInfo.bio}
@@ -80,7 +80,7 @@ export default function About() {
               <Briefcase className="w-5 h-5" />
             </span>
             <h3 className="font-display font-semibold text-xl text-white">
-              Experience &amp; Journey
+              Experience
             </h3>
           </div>
 
