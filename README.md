@@ -2,7 +2,7 @@
 
 This is my portfolio for backend and full-stack engineering work. It brings together selected projects, a short career timeline, and a direct way to discuss freelance work.
 
-**Live site:** [alok-sde.vercel.app](https://alok-sde.vercel.app/)
+**Current portfolio source:** [Alok345/bio](https://github.com/Alok345/bio) (Next.js). This repository contains the earlier React/Vite version.
 
 ## Project overview
 
