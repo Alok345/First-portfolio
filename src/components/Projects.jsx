@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FolderGit2 } from 'lucide-react';
+import { ArrowUpRight, FolderGit2 } from 'lucide-react';
 import { projects } from '../data/portfolio';
 
 const categories = ['All', ...new Set(projects.map((project) => project.category))];
@@ -30,7 +30,7 @@ export default function Projects() {
             Selected <span className="text-gradient">Case Studies</span>
           </h2>
           <p className="mt-4 text-slate-400">
-            Examples of my work on employee tools, automation dashboards, and authenticated web apps.
+            Examples of my work on employee tools, dashboards, and open-source projects.
           </p>
         </motion.div>
 
@@ -99,6 +99,17 @@ export default function Projects() {
                       {item}
                     </span>
                   ))}
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="ml-auto inline-flex items-center gap-1 text-xs font-medium text-cyan-300 hover:text-white"
+                    >
+                      {project.linkLabel}
+                      <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    </a>
+                  )}
                 </div>
               </motion.article>
             ))}

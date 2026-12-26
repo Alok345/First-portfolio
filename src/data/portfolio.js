@@ -91,5 +91,25 @@ export const projects = [
       "Tailwind CSS"
     ],
     "accent": "from-violet-500/20 to-fuchsia-500/20"
+  },
+  {
+    "id": 4,
+    "title": "Academic Portal Monitor",
+    "category": "Open Source",
+    "description": "Contributed merged fixes and regression tests for grade calculations, activity updates, notifications, and ZIP document parsing in an academic portal monitor.",
+    "tech": ["Python", "SQLite", "Unit tests"],
+    "accent": "from-amber-500/20 to-orange-500/20",
+    "link": "https://github.com/haseeb786-code/portal-app/pulls?q=is%3Apr+author%3AAlok345+is%3Amerged",
+    "linkLabel": "View merged contributions"
+  },
+  {
+    "id": 5,
+    "title": "WebStatus Feature Definitions",
+    "category": "Open Source",
+    "description": "Opened a pull request to link WebStatus feature pages to their source YAML definitions, with tests for link generation and rendering. The pull request is awaiting review.",
+    "tech": ["TypeScript", "Lit", "Browser tests"],
+    "accent": "from-sky-500/20 to-emerald-500/20",
+    "link": "https://github.com/GoogleChrome/webstatus.dev/pull/3110",
+    "linkLabel": "View pull request"
   }
 ];
